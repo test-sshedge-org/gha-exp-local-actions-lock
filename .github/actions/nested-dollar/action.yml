@@ -1,0 +1,6 @@
+name: N1
+description: uses another $/ action
+runs:
+  using: composite
+  steps:
+    - uses: $/.github/actions/with-remote

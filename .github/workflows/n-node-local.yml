@@ -1,0 +1,9 @@
+name: node-local
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: $/.github/actions/node-local
