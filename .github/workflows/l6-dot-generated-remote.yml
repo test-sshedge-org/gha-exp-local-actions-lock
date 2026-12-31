@@ -1,0 +1,21 @@
+name: L6 workspace action written at runtime with a remote child
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p .github/actions/generated
+          cat > .github/actions/generated/action.yml <<'YAML'
+          name: Generated
+          description: Written by an earlier step.
+          runs:
+            using: composite
+            steps:
+              - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+                with:
+                  script: console.log("generated child ran")
+          YAML
+      - uses: ./.github/actions/generated
