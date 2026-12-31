@@ -4,8 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/c0-unlisted.yml': []
-    '.github/workflows/l1-dollar-remote.yml':
-        - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
+    '.github/workflows/l1-dollar-remote.yml': []
     '.github/workflows/l2-dollar-run.yml': []
     '.github/workflows/l3-dot-remote.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -17,8 +16,3 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3':
-        ref: 'v9.0.0'
-        commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
-        owner_id: 44036562
-        repo_id: 205262760
