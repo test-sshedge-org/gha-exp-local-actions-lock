@@ -1,0 +1,9 @@
+name: C0 control not in the lockfile
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "control ran"

@@ -1,0 +1,7 @@
+name: Local action with only run steps
+description: Composite action with no remote dependencies.
+runs:
+  using: composite
+  steps:
+    - run: echo "run-only ran"
+      shell: bash
